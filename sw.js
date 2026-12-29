@@ -1,5 +1,5 @@
 // ambil dari internet dulu, pakai simpanan kalau offline
-const NAMA = 'xiolirik-v2';
+const NAMA = 'xiolirik-v4';
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', e => {
