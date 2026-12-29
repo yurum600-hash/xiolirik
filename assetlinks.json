@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.vercel.xiolirik.twa",
+        "sha256_cert_fingerprints": ["F6:FA:47:A0:57:39:36:C0:EC:AB:71:25:94:E0:61:96:C7:86:6B:00:D7:57:95:0C:51:73:98:65:B7:75:95:C5"]
+      }
+    }]
